@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+*Currently under construction.*
+
 I am a Research Fellow in the [School of Engineering](https://warwick.ac.uk/fac/sci/eng/) at the University of Warwick, supervised by [Dr. Michael Faulkner](https://michaelfaulkner.github.io/). I specialise in statistical mechanics within the canonical ensemble with a particular focus on sampling algorithms. My current research is focused on the development and analysis of Monte Carlo sampling algorithms.
 
 My current research entails:
