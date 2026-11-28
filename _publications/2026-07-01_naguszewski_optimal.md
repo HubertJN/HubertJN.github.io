@@ -3,7 +3,7 @@ list_title: "[3] Optimal parallelisation strategies for flat histogram Monte Car
 title: "Optimal parallelisation strategies for flat histogram Monte Carlo sampling"
 published: journal
 authors: '<u>H. J. Naguszewski</u>, C. D. Woodgate, D. Quigley'
-date: 2026-07-17
+date: 2026-07-01
 collection: publications
 arXiv: "arXiv:2510.11562"
 arXivurl: "https://arxiv.org/abs/2510.11562"

@@ -3,7 +3,7 @@ list_title: "[1] Emergent B2 chemical orderings in the AlTiVNb and AlTiCrMo refr
 title: "Emergent B2 chemical orderings in the AlTiVNb and AlTiCrMo refractory high-entropy superalloys studied via first-principles theory and atomistic modelling"
 published: journal
 authors: 'C. D. Woodgate, <u>H. J. Naguszewski</u>, D. Redka, J. Minár, D. Quigley, J. B. Staunton'
-date: 2025-08-12
+date: 2025-10-01
 collection: publications
 arXiv: "arXiv:2503.13235"
 arXivurl: "https://arxiv.org/abs/2503.13235"

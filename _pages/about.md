@@ -17,8 +17,8 @@ My current research entails:
 1. **Simulated tempering**  
    Simulated tempering allows a single system to wander up and down a ladder of temperatures, escaping energy barriers at high temperature before returning to sample the low-temperature states. The catch is that it needs a set of weights for each temperature, which one does not know beforehand. I am looking at how well these weights can be learned on the fly in the nonreversible version of the algorithm, using the 2D Ising model as a test case.
 
-2. **Event chain Monte Carlo**  
-   Event chain Monte Carlo is a rejection-free, nonreversible algorithm. I am currently bringing myself up to speed on how it works.
+2. **Event-chain Monte Carlo**  
+   Event-chain Monte Carlo is a rejection-free, nonreversible algorithm. I am currently bringing myself up to speed on how it works.
 
 And I continue to dabble in the following:
 

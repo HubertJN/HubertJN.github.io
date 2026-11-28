@@ -1,13 +1,13 @@
 ---
-list_title: "[2] Learned Committors as Reaction Coordinates for Nucleation Rates"
+list_title: "[1] Learned Committors as Reaction Coordinates for Nucleation Rates"
 title: "Learned Committors as Reaction Coordinates for Nucleation Rates"
 published: preprint
 authors: '<u>H. J. Naguszewski</u>, D. Quigley'
-date: 2026-07-10
+date: 2026-07-09
 collection: publications
 arXiv: "arXiv:2607.08207"
 arXivurl: "https://arxiv.org/abs/2607.08207"
-venue: "Submitted to Physical Review Letters in July 2026"
+venue: "Under revision at Physical Review Letters"
 ---
 
 <h3>Abstract</h3>

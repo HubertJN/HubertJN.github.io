@@ -1,13 +1,14 @@
 ---
-list_title: "[1] Electronic structure, phase stability, and transport properties of the AlTiVCr lightweight high-entropy alloy: A computational study"
+list_title: "[4] Electronic structure, phase stability, and transport properties of the AlTiVCr lightweight high-entropy alloy: A computational study"
 title: "Electronic structure, phase stability, and transport properties of the AlTiVCr lightweight high-entropy alloy: A computational study"
-published: preprint
+published: journal
 authors: 'C. D. Woodgate, <u>H. J. Naguszewski</u>, N. F. Piwek, D. Redka'
-date: 2026-01-23
+date: 2026-11-09
 collection: publications
 arXiv: "arXiv:2601.16528"
 arXivurl: "https://arxiv.org/abs/2601.16528"
-venue: Submitted to the Journal of Materials Research in January 2026
+venue: "Journal of Materials Research"
+paperurl: "https://doi.org/10.1557/s43578-026-01999-z"
 ---
 
 <h3>Abstract</h3>

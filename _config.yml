@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Hubert J. Naguszewski"
 title_separator          : "-"
 name                     : &name "Hubert J. Naguszewski"
-description              : &description "Academic portfolio of Hubert J. Naguszewski, a theoretical physicist and computational materials scientist at the University of Warwick."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Academic portfolio of Hubert J. Naguszewski, a computational statistical physicist at the University of Warwick working on statistical sampling, scientific machine learning and data science."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://hubertjn.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Hubert J. Naguszewski"
   pronouns         : # example: "she/her"  
-  bio              : "Theoretical Physicist & Computational Materials Scientist"
+  bio              : "Computational Statistical Physicist | Statistical Sampling | Scientific Machine Learning | Data Science"
   location         : #"Earth"
   employer         : "University of Warwick"
   uri              : # URL
-  email            : "hubert.naguszewski@warwick.ac.uk" 
+  email            : "hubert.j.naguszewski@warwick.ac.uk" 
 
   # Academic websites
   academia         : # URL
@@ -268,7 +268,7 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
+      share: false
       comments: true
   # _portfolio
   - scope:
